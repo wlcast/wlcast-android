@@ -99,7 +99,7 @@ class WlcastSessionViewModel(application: Application) : AndroidViewModel(applic
             authToken = token,
             tls = null,
             videoOutput = FfiVideoOutputMode.ENCODED_ANNEX_B,
-            audioOutput = FfiAudioOutputMode.NONE,
+            audioOutput = FfiAudioOutputMode.DISABLED,
         )
 
         val handler = object : WlcastEventHandler {
